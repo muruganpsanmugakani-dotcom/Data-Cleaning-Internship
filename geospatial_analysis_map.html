@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_787ab96d82693576e3fa522e1849e90d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_787ab96d82693576e3fa522e1849e90d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_787ab96d82693576e3fa522e1849e90d = L.map(
+                "map_787ab96d82693576e3fa522e1849e90d",
+                {
+                    center: [11.0, 78.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_436c7c98bccfd95d60369715289180e2 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_436c7c98bccfd95d60369715289180e2.addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+            var circle_marker_2a0e496409801e0a930933f78fbdf876 = L.circleMarker(
+                [13.0827, 80.2707],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_870c635998c09cda6d843635a42069cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9a7bb994771640e8da44194d9b152c7 = $(`<div id="html_e9a7bb994771640e8da44194d9b152c7" style="width: 100.0%; height: 100.0%;">City: Chennai | Sales: 95000 | Stores: 8</div>`)[0];
+                popup_870c635998c09cda6d843635a42069cf.setContent(html_e9a7bb994771640e8da44194d9b152c7);
+            
+        
+
+        circle_marker_2a0e496409801e0a930933f78fbdf876.bindPopup(popup_870c635998c09cda6d843635a42069cf)
+        ;
+
+        
+    
+    
+            var circle_marker_f477c149918066aef56a1ebfb57e26e6 = L.circleMarker(
+                [11.0168, 76.9558],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_60fdd8801e0c3db46614026c79227493 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6233ebf5d42be8e70363ea68e15fb255 = $(`<div id="html_6233ebf5d42be8e70363ea68e15fb255" style="width: 100.0%; height: 100.0%;">City: Coimbatore | Sales: 75000 | Stores: 5</div>`)[0];
+                popup_60fdd8801e0c3db46614026c79227493.setContent(html_6233ebf5d42be8e70363ea68e15fb255);
+            
+        
+
+        circle_marker_f477c149918066aef56a1ebfb57e26e6.bindPopup(popup_60fdd8801e0c3db46614026c79227493)
+        ;
+
+        
+    
+    
+            var circle_marker_01ba369545c201f757cee4f9580409ab = L.circleMarker(
+                [9.9252, 78.1198],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_d0d26f10ea190b4164e3d07dd7801b43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_63f5f00477d3c95f48594074b3de2411 = $(`<div id="html_63f5f00477d3c95f48594074b3de2411" style="width: 100.0%; height: 100.0%;">City: Madurai | Sales: 85000 | Stores: 2</div>`)[0];
+                popup_d0d26f10ea190b4164e3d07dd7801b43.setContent(html_63f5f00477d3c95f48594074b3de2411);
+            
+        
+
+        circle_marker_01ba369545c201f757cee4f9580409ab.bindPopup(popup_d0d26f10ea190b4164e3d07dd7801b43)
+        ;
+
+        
+    
+    
+            var circle_marker_a952cccd8697d7a752812b45fbd51918 = L.circleMarker(
+                [10.7905, 78.7047],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_cf52a4a906b5a185908b3629470b8acb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_845bc37f6324684a517ef864a23b7db8 = $(`<div id="html_845bc37f6324684a517ef864a23b7db8" style="width: 100.0%; height: 100.0%;">City: Trichy | Sales: 60000 | Stores: 4</div>`)[0];
+                popup_cf52a4a906b5a185908b3629470b8acb.setContent(html_845bc37f6324684a517ef864a23b7db8);
+            
+        
+
+        circle_marker_a952cccd8697d7a752812b45fbd51918.bindPopup(popup_cf52a4a906b5a185908b3629470b8acb)
+        ;
+
+        
+    
+    
+            var circle_marker_7b600e2d61802c665bdfd9902e377454 = L.circleMarker(
+                [11.6643, 78.146],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_f6e096fe8fc380cf51fa0e432e1ed114 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88535a8cf03ebe799391782c4d008651 = $(`<div id="html_88535a8cf03ebe799391782c4d008651" style="width: 100.0%; height: 100.0%;">City: Salem | Sales: 70000 | Stores: 2</div>`)[0];
+                popup_f6e096fe8fc380cf51fa0e432e1ed114.setContent(html_88535a8cf03ebe799391782c4d008651);
+            
+        
+
+        circle_marker_7b600e2d61802c665bdfd9902e377454.bindPopup(popup_f6e096fe8fc380cf51fa0e432e1ed114)
+        ;
+
+        
+    
+    
+            var circle_marker_77466fe47bbe6b3bf22297f5c4e9175c = L.circleMarker(
+                [11.341, 77.7172],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_1b3f91c5eb828b86bf26be9301386257 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc4667630af9dfa75c25400392cb72db = $(`<div id="html_cc4667630af9dfa75c25400392cb72db" style="width: 100.0%; height: 100.0%;">City: Erode | Sales: 40000 | Stores: 1</div>`)[0];
+                popup_1b3f91c5eb828b86bf26be9301386257.setContent(html_cc4667630af9dfa75c25400392cb72db);
+            
+        
+
+        circle_marker_77466fe47bbe6b3bf22297f5c4e9175c.bindPopup(popup_1b3f91c5eb828b86bf26be9301386257)
+        ;
+
+        
+    
+    
+            var circle_marker_af201c2035e12d041837685b85f039e8 = L.circleMarker(
+                [12.9165, 79.1325],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_aafd93b882a8107acca855459cfabdc7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04d4ca5214f703ba71df673980d61871 = $(`<div id="html_04d4ca5214f703ba71df673980d61871" style="width: 100.0%; height: 100.0%;">City: Vellore | Sales: 90000 | Stores: 1</div>`)[0];
+                popup_aafd93b882a8107acca855459cfabdc7.setContent(html_04d4ca5214f703ba71df673980d61871);
+            
+        
+
+        circle_marker_af201c2035e12d041837685b85f039e8.bindPopup(popup_aafd93b882a8107acca855459cfabdc7)
+        ;
+
+        
+    
+    
+            var circle_marker_b56f46cd663dc6451e8f640283bd904e = L.circleMarker(
+                [8.7139, 77.7567],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_787ab96d82693576e3fa522e1849e90d);
+        
+    
+        var popup_b8aaa4bfae73900064e2bafc9155fd2c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9bcfc9a2f162b8af2e33449ad1daea76 = $(`<div id="html_9bcfc9a2f162b8af2e33449ad1daea76" style="width: 100.0%; height: 100.0%;">City: Tirunelveli | Sales: 35000 | Stores: 1</div>`)[0];
+                popup_b8aaa4bfae73900064e2bafc9155fd2c.setContent(html_9bcfc9a2f162b8af2e33449ad1daea76);
+            
+        
+
+        circle_marker_b56f46cd663dc6451e8f640283bd904e.bindPopup(popup_b8aaa4bfae73900064e2bafc9155fd2c)
+        ;
+
+        
+    
+</script>
+</html>
