@@ -1,0 +1,9 @@
+City,Latitude,Longitude,Sales,Stores,Opportunity
+Chennai,13.0827,80.2707,95000,8,False
+Coimbatore,11.0168,76.9558,75000,5,False
+Madurai,9.9252,78.1198,85000,2,True
+Trichy,10.7905,78.7047,60000,4,False
+Salem,11.6643,78.146,70000,2,False
+Erode,11.341,77.7172,40000,1,False
+Vellore,12.9165,79.1325,90000,1,True
+Tirunelveli,8.7139,77.7567,35000,1,False
