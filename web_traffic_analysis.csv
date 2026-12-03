@@ -1,0 +1,11 @@
+UserID,Page,PageViews,SessionDuration,DropOff
+1,Home,5,300,No
+2,Products,3,180,Yes
+3,Home,4,240,No
+4,About,2,120,Yes
+5,Products,6,360,No
+6,Home,3,150,Yes
+7,Cart,2,100,Yes
+8,Products,4,280,No
+9,Cart,3,200,Yes
+10,Checkout,5,400,No
